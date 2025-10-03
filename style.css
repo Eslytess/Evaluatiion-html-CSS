@@ -1,0 +1,781 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: "Poppins", sans-serif;
+
+}
+
+body {
+    background-color:#f7f7f7;
+}
+
+/* Nabar */
+.burger {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  
+  cursor: pointer;
+  gap: 5px;
+  padding: 10px;
+  z-index: 10001;
+}
+
+.burger span {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+.navbar_lister {
+  display: flex;
+  gap: 20px;
+}
+
+#navbar {
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.navbar_lister {
+    display: flex;
+    gap: 20px;
+}
+
+#navbar button {
+    background-color: #f15a30;
+    padding: 30px;
+    color: black;
+    text-align: center;
+}
+
+#navbar a {
+    background-color: #000;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 15px
+}
+
+#navbar .navbar_acc {
+    color: #f15a30;
+}
+
+#navbar a:hover {
+    color: #f15a30;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(#000000bf, #00000012),
+        url(./IMG/homme-carton-camionnette.webp)center/cover no-repeat;
+    display: flex;
+    height: 65vh;
+    top: 0;
+    color: white;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1 {
+    max-width: 700px;
+    margin-bottom: 55px;
+    font-size: 55px;
+    margin-left: 45px;
+}
+
+.header_buttons {
+    display: flex;
+    margin-left: 45px;
+    max-width: 500px;
+
+}
+
+.header_buttons button {
+    padding: 20px 30px;
+    font-size: 16px;
+    text-align: start;
+    border: none;
+    cursor: pointer;
+}
+
+.header_presentation_button_black {
+    background-color: #000000;
+    color: white;
+}
+
+.header_presentation_button_orange {
+    background-color: #f15a30;
+}
+
+/* SECTION 1 | PRESENTATION DE L'ENTREPRISE */
+.container_presentation {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-height: 600px;
+    border-top: 1px solid white;
+    overflow: hidden;
+}
+
+.container_presentation_txt {
+    background: #f15a30;
+    color: #000;
+    padding: 60px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.container_presentation_txt h2 {
+    font-size: 48px;
+    margin-bottom: 8px;
+    margin-left: 145px;
+    color: white;
+    
+}
+
+.container_presentation_txt p {
+    margin-left: 145px;
+    max-width: 450px;
+}
+
+.container_presentation_txt button {
+    margin-top: 18px;
+    padding: 10px 14px;
+    margin-left: 145px;
+    border: none;
+    background: #000;
+    color: #fff;
+    width: 200px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.container_presentation_img {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    background: #fff;
+}
+
+.container_presentation_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* SECTION 2 | nos services */
+
+.container_service {
+    width: 100%;
+    display: flex;
+    padding: 0 40px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container_service_blocs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+}
+
+.container_service h2 {
+    font-size: 40px;
+    padding: 45px;
+}
+
+.container_service_blocs img {
+    width: 100%;
+
+    height: auto;
+    object-fit: cover;
+}
+
+.container_service_blocs p {
+    max-width: 450px;
+}
+
+.container_service_bloc {
+    margin-left: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+
+}
+
+.container_service_bloc h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    max-width: 350px;
+}
+
+.container_service_txt {
+    background-color: white;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.container_service_blocs button {
+    background-color: #f15a30;
+    margin: 15px 0;
+    margin-bottom: 45px;
+    border: none;
+    padding: 15px;
+    width: 150px;
+    font-weight: 800;
+}
+
+/* SECTION 4 | UNSERVICE DE CONFIANCE */
+.container_confiance {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 55px;
+    box-sizing: border-box;
+}
+
+.container_confiance_img {
+    position: relative;
+}
+
+.container_confiance_img img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    filter: brightness(0.6)
+}
+
+.container_confiance_footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.container_confiance_footer div {
+    padding: 40px 50px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.container_confiance_footer h3 {
+    text-align: center;
+}
+.container_confiance_txt_img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+.black {
+    background-color: #000;
+    color: white
+}
+.orange {
+    background-color: #f15a30;
+    color: white;
+}
+.white {
+    background-color: white;
+    color: #000;
+   
+}
+
+/* Carrousel com client */
+.slideshow_comment h3 {
+    display: flex;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: 600;
+    padding-top: 100px;
+}
+.slideshow_chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  gap: 20px; 
+  margin: 40px 0;
+  position: relative;
+}
+
+.slideshow_comments {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.usage__image-item {
+  width: 400px;
+  padding: 0px 40px;
+  text-align: center;
+  font-size: 18px;
+  margin: 50px;
+
+}
+.usage__button {
+  background: transparent;
+  border: none;
+  font-size: 2.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BANDEAU D'IMAGE */
+.container_logo {
+    display: flex;
+    justify-content: space-around;
+    background-color:#f7f7f7;
+}
+
+/* FORMULAIRE DE CONTACT */ 
+
+.form_devis {
+    background-color: #f15a30;
+    color: white;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+}
+.form_devis_txt {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    flex-wrap: wrap;
+    align-content: center;
+    
+   
+}
+.form_devis_txt p {
+    color: black;
+    font-size: 18px;
+    max-width: 400px;
+    text-align: start;
+}
+.form_devis_txt h2 {
+    font-size: 40px;
+    max-width: 300px;
+    
+}
+form {
+    flex: 1;
+    margin-right: 150px;
+}
+.grid_section {
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    padding: 45px;
+   
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+} 
+form input  {
+    padding: 25px;
+    border: none;
+}
+textarea {
+    padding: 15px;
+}
+form label {
+    color: black;
+    padding-bottom: 15px;
+}
+form button {
+   margin-left: 70px;
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 20px;
+    width: 700px;
+    margin-bottom: 150px;
+}
+/* FOOTER ENSEMBLE DU SITE */ 
+footer {
+    background-color: #000;
+    color: white;
+}
+.footer_site {
+    display: flex;
+    justify-content: space-between;
+}
+.footer_site .uppercase {
+    text-transform: uppercase;
+    padding: 45px 0;
+}
+ .one {
+    padding: 25px;
+    margin: 25px;
+ }
+ .space {
+    margin-top: 55px;
+    margin-bottom: 55px;
+ }
+ .follow_footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+    
+ }
+  .follow_footer img {
+    padding: 15px;
+  }
+
+
+
+/*
+///////////////////////
+PAGE 2 | A PROPOS 
+//////////////////////
+*/
+/* HEADER */
+#header_a_propos p {
+ padding: 100px 200px;
+ line-height: 1.5;
+ overflow: hidden;
+}
+#header_a_propos h2 {
+    font-size: 70px;   
+}
+
+/* Footer header */
+.footer_header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+    font-size: 40px;
+    font-weight: 100;
+}
+/* CONTAINER FONCTIONNEMENT ENTREPRISE */
+#container_fonctionnement {
+    flex-direction: column-reverse;
+    padding: 0;
+}
+#container_fonctionnement .image_fonctionnement{
+   object-position: center -500px;
+   height: 650px;
+}
+.title {
+ left: 40%;
+ height: 50%;
+ font-size: 3rem;
+}
+.paragraphe {
+    left:41% ;
+    font-size: 20px;
+    max-width: 550px;
+    text-align: start;
+}
+.blocks_confiance {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.block_confiance {
+   padding: 100px;
+}
+/*
+///////////////////////
+PAGE 3 | Services
+//////////////////////
+*/
+.container_presentation_img button {
+    padding: 15px;
+    border: none;
+    background-color:#f15a30;
+    font-weight: 800;
+}
+.container_presentation_img em {
+    color: transparent;
+}
+
+.services_container_page-service {
+    margin: 85px 0;
+}
+
+/*
+///////////////////////
+PAGE 4 | Conseils
+//////////////////////
+*/
+.container_conseils {
+    display: grid;
+    grid-template-columns:  1fr 1fr;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    padding: 85px;
+}
+.container_conseil {
+    padding: 90px;
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+.container_conseil h3 {
+    padding: 15px;
+}
+.container_conseil p {
+    padding: 40px;
+    margin: 0px 60px;
+    text-align: center;
+}
+.orange_conseil {
+    background-color: #f15a30;
+}
+/*
+///////////////////////
+PAGE 5 | Contact
+//////////////////////
+*/
+.iframe_map {
+    width: 100%;
+    height: 450px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.iframe_map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+   
+}
+.container_adresse_contact {
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+    padding: 120px;
+  
+}
+.container_adresse_contact_text {
+font-size: 40px;
+max-width: 300px;
+}
+.container_adresse_contact_ul {
+  font-size: 20px;
+}
+.container_secteur {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 85px;
+}
+.container_secteur-ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    width: 30%;
+    justify-items: center
+}
+.container_secteurtxt {
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+.container_secteur-ul li {
+    padding: 5px;
+    text-align: center;
+     font-size: 20px ; 
+
+}
+  /* RESPONSIVE  TABLETTE PUIS MOBILE */
+@media (max-width: 1024px) {
+
+    
+    .container_presentation_txt h2,
+    .container_presentation_txt p,
+    .container_presentation_txt button {
+        font-size: 20px;
+        margin-left: 50px;
+        overflow: hidden;
+    }
+     .container_presentation_txt p {
+        font-size: 15px;
+     }
+    .container_presentation_img {
+        overflow: hidden;
+        object-position: top;
+        padding-top: 100px;
+    }
+
+    .container_service_blocs {
+        grid-template-columns: 1fr;
+    }
+
+    .grid_section {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .footer_site {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form_devis {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    form {
+        margin-right: 0;
+    }
+}
+
+/* MOBILE - moins de 768px */
+@media (max-width: 768px) {
+ #navbar {
+    flex-direction: row;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px;
+  }
+    .burger {
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar_lister {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: #000;
+  }
+
+  .navbar_lister.active {
+    display: flex;
+  }
+
+
+    header h1 {
+        font-size: 32px;
+        margin-left: 20px;
+        margin-bottom: 30px;
+    }
+
+    .header_buttons {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 20px;
+    }
+
+    .container_presentation {
+        flex-direction: column;
+    }
+
+    .container_service_blocs {
+        grid-template-columns: 1fr;
+    }
+
+    .container_confiance_footer {
+        grid-template-columns: 1fr;
+    }
+
+    .usage__image-item {
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .grid_section {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    form button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .footer_site {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+
+    #header_a_propos{
+        flex-direction: row;
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+
+
+    }
+    #header_a_propos p {
+        font-size: 10px;
+        text-align: start;
+        margin: 5px;
+        padding: 0;
+        
+    }
+    #header_a_propos h2 {
+    font-size: 20px;   
+    margin: 0;
+    padding: 0;}
+
+    .footer_header h2 {
+        font-size: 18px;
+    }
+    .title {
+        color: #000;
+        font-size: 20px;
+        text-align: start;
+    }
+    .paragraphe {
+        color: #000;
+        font-size: 10px;
+    }
+    .container_conseils {
+    display: flex;
+    flex-direction: column;
+   overflow: visible;
+    
+    }
+    .container_conseil {
+        height: 100px;
+        padding: 0;
+        margin: 0;
+     
+    }
+    .container_conseil p {
+        font-size: 10px;
+       
+    }
+}

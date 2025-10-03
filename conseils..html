@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation-HTML_CSS</title>
+    <link rel="stylesheet" href="style.css">
+     <script src="script.js" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Kaisei+Decol&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Shadows+Into+Light&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR DU SITE -->
+<nav id="navbar">
+    <img src="./IMG/capture.png" alt="logo">
+
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="navbar_lister" id="navbar_lister">
+        <a href="./index.html" class="navbar_acc">Acceuil</a>
+        <a href="./a-propos.html">A propos</a>
+        <a href="./nos-services.html">Services</a>
+        <a href="./conseils..html">Conseils</a>
+        <a href="./contact.html">Contact</a>
+    </div>
+
+    <div>
+        <button><b>Devis Gratuit</b></button>
+    </div>
+</nav>
+
+      <section id="header_a_propos" class="container_presentation">
+        <div class="container_presentation_txt">
+            <h2>Nos <br> Conseils</h2>
+        </div>
+        <div class="container_presentation_img">
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte. Cliquez sur « Modifier Texte » ou double-cliquez
+                ici pour ajouter votre contenu et personnaliser les polices. Déplacez-moi où vous le souhaitez sur votre
+                page. C'est l'espace idéal pour raconter une histoire. Présentez votre entreprise, vos services et vos
+                équipes.
+
+                ​<br><br>
+
+                <em>C'est l'espace idéal pour une description longue de vos services et de vos équipes. Utilisez cet espace
+                pour décrire les activités de votre entreprise. Présentez votre équipe et les services que vous
+                proposez. Expliquez à vos visiteurs vos motivations, votre histoire, vos objectifs et soulignez vos
+                avantages par rapport à vos concurrents. Démarquez-vous et captivez l'attention de vos visiteurs.q</em></p>
+        </div>
+    </section>
+
+
+    <section class="container_conseils">
+        <div class="container_conseil black">
+            <h3>FAITES UNE LISTE</h3>
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte. Cliquez sur « Modifier Texte » ou double-cliquez ici pour ajouter votre contenu et personnaliser les polices. Déplacez-moi où vous le souhaitez sur votre page. Présentez votre activité à vos visiteurs.
+</p>
+        </div>
+         <div class="container_conseil orange_conseil">
+            <h3>DÉBARRASSEZ-VOUS DU SUPERFLU</h3>
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte. Cliquez sur « Modifier Texte » ou double-cliquez ici pour ajouter votre contenu et personnaliser les polices. Déplacez-moi où vous le souhaitez sur votre page. Présentez votre activité à vos visiteurs.
+</p>
+        </div>
+         <div class="container_conseil orange_conseil">
+            <h3>ÉQUIPEZ-VOUS DU MATÉRIEL ADÉQUATE</h3>
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte. Cliquez sur « Modifier Texte » ou double-cliquez ici pour ajouter votre contenu et personnaliser les polices. Déplacez-moi où vous le souhaitez sur votre page. Présentez votre activité à vos visiteurs.
+</p>
+        </div>
+         <div class="container_conseil black">
+            <h3>COMMENT ORGANISER SES AFFAIRES</h3>
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte. Cliquez sur « Modifier Texte » ou double-cliquez ici pour ajouter votre contenu et personnaliser les polices. Déplacez-moi où vous le souhaitez sur votre page. Présentez votre activité à vos visiteurs.
+</p>
+        </div>
+
+    </section>
+
+
+    
+      <!-- 6 | Formulaire de devis -->
+    <section class="form_devis">
+        <section class="form_devis_txt">
+            <h2>Votre devis gratuit</h2>
+            <p>Paragraphe. Cliquez ici pour ajouter votre propre texte et le modifier.</p>
+        </section>
+        <form>
+            <div class="grid_section">
+            <div class="column">
+<label for="ville">Ville déménagement *</label>
+  <input id="ville" type="text" name="ville">
+            </div>
+            <div class="column">
+  <label for="déména">Ville déménagement *</label>
+  <input id="déména" type="text" name="déména">
+            </div>
+            <div class="column">
+                <label for="date">Date déménagement *</label>
+  <input type="date"  id="date" name="date">
+            </div>
+            <div class="column">
+  <label for="number">Nombre de pièces *"</label>
+  <input id="number" type="number" name="number">
+            </div>
+            <div class="column">
+                <label for="name">Nom</label>
+  <textarea id="name"  placeholder="Nom" name="name"></textarea>
+            </div>
+            <div class="column">
+                <label  for="tel">Téléphone</label>
+  <input type="tel" id="tel" placeholder="Téléphone">
+            </div>
+            </div>
+        
+      
+            <div class="button_form">
+  <button type="submit">Envoyer</button>
+            </div>
+                  
+</form>
+  </section>
+    <!-- FOOTER DU SITE-->
+    <footer>
+        <section class="footer_site">
+            <div class="footer_site_section one">
+                <img src="./IMG/capture.png" alt="logo-site">
+                <p class="space">Numéro de licence : 123-456-7890</p>
+                <p>© 2023 par Paul et fils. <br> Créé avec Wix.com</p>
+            </div>
+            <div class="footer_site_section two">
+                <p class="uppercase">CONTACT</p>
+                <p>Tél : 01 23 45 67 89</p>
+                <p>E-mail : info@monsite.fr</p>
+                <p class="space">15 rue du château
+                    <br>
+                    75001 Paris, France
+                </p>
+            </div>
+            <div class="footer_site_section three">
+                <p class="uppercase">HORAIRES D'OUVERTURE</p>
+                <p>Lun-Ven : 7h - 22h <br>
+                    Samedi : 8h - 22h <br>
+
+                    Dimanche : 8h - 23h</p>
+            </div>
+            <div>
+                <p class="uppercase">RESSOURCES</p>
+                <ul>
+                    <li>Adresses</li>
+                    <li>Conseils</li>
+                    <li>FAQ</li>
+                    <li>Mentions légales</li>
+                    <li>Politique en matière de cookies</li>
+                    <li>Politique en matière de confidentialité</li>
+                    <li>Conseils d'utilisation</li>
+                </ul>
+
+            </div>
+
+        </section>
+    
+        <section class="follow_footer">
+            <img src="./IMG/facebook.png" alt="logo-facebook">
+            <img src="./IMG/twitter.png" alt="logo-twitter">
+            <img src="IMG/picto-webflow.png" alt="logo-webflow" width="52px">
+            <img src="./IMG/youtube.png" alt="logo-yotube">
+        </section>
+    </footer>
+</body>
+
+</html>
